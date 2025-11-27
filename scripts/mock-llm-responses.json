@@ -1,0 +1,24 @@
+{
+  "default": {
+    "candidates": [
+      {
+        "move": "g1f3",
+        "san": "Nf3",
+        "eval": 0.10,
+        "reason": "Develops a piece and controls the center. A solid, all-purpose move.",
+        "human_risk": "low",
+        "confidence": "high"
+      },
+      {
+        "move": "d2d4",
+        "san": "d4",
+        "eval": 0.11,
+        "reason": "A great way to control the center and prepare to develop your pieces.",
+        "human_risk": "low",
+        "confidence": "high"
+      }
+    ],
+    "advice": "Focus on central control and piece development in the opening.",
+    "confidence": "high"
+  }
+}

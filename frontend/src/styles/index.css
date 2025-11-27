@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  --chess-board-light: #f0d9b5;
+  --chess-board-dark: #b58863;
+  --accent: #3b82f6;
+  --danger: #ef4444;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  @apply bg-gray-50 text-gray-900;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Chessboard styling */
+.chessboard-wrapper {
+  aspect-ratio: 1;
+  max-width: 100%;
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  background: var(--chess-board-light);
+}
+
+/* Smooth transitions */
+button,
+select,
+input {
+  transition: all 200ms ease-in-out;
+}
+
+button:disabled {
+  @apply opacity-50 cursor-not-allowed;
+}
